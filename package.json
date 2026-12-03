@@ -1,0 +1,17 @@
+{
+  "name": "stellarforge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Stellarforge - a real-time gravitational N-body galaxy simulation. WebGPU compute shaders with WebGL2 and Canvas2D fallbacks.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "@webgpu/types": "^0.1.51"
+  }
+}
